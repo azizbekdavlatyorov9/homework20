@@ -1,0 +1,20 @@
+{
+  "scripts": {
+    "dev": "nodemon --exec ts-node index.ts"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "name": "6-oy-8-dars-qoshimcha",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
